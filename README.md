@@ -1,3 +1,6 @@
+
+</think>
+
 # n8n NocoBase Custom Node
 
 This is a custom n8n node for NocoBase, designed for deep integration and ease of use with AI-powered workflows.
@@ -26,6 +29,7 @@ This node is optimized for use with **n8n AI Agents**. It includes the `usableAs
 1. Navigate to your n8n custom nodes directory:
    ```bash
    cd ~/.n8n/custom
+   ```
 
 2. Clone this repository
 ```bash
